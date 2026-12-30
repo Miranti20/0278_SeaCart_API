@@ -1,0 +1,17 @@
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+*.log
+*.jks
+*.keystore
+**/local.properties
+**/.gradle/
+**/build/
+backend/coverage/
+.DS_Store
+
+**/seacart_local.pem
+*.p12
+*.key
+**/.kotlin/
